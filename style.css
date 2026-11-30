@@ -440,9 +440,10 @@ footer {
     min-height: 560px;
   }
 
-  /* A kép: a középső-bal rész látszik (a lovasok) */
+ /* A mobil kép: álló fotó */
   .hero-bg {
-    background-position: 40% center;
+    background-image: url('images/hero-mobik.png');
+    background-position: center 30%;
   }
 
   /* Sötétítés alul, hogy a szöveg olvasható legyen */
