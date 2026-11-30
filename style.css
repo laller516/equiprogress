@@ -440,9 +440,9 @@ footer {
     min-height: 560px;
   }
 
- /* A mobil kép: álló fotó */
+/* A mobil kép: álló fotó */
   .hero-bg {
-    background-image: url('images/hero-mobik.png');
+    background-image: url('images/hero-mobile.jpg');
     background-position: center 30%;
   }
 
