@@ -433,7 +433,51 @@ footer {
   .nav.open { transform: translateY(0); }
   .nav a:not(.btn) { color: var(--ink) !important; font-size: 1.1rem; }
 }
+/* ---------- HERO: MOBIL ---------- */
+@media (max-width: 600px) {
+  .hero {
+    height: 100svh;
+    min-height: 560px;
+  }
 
+  /* A kép: a középső-bal rész látszik (a lovasok) */
+  .hero-bg {
+    background-position: 40% center;
+  }
+
+  /* Sötétítés alul, hogy a szöveg olvasható legyen */
+  .hero-overlay {
+    background: linear-gradient(180deg, rgba(21, 33, 28, 0.2) 0%, rgba(21, 33, 28, 0.25) 35%, rgba(21, 33, 28, 0.92) 100%);
+  }
+
+  /* A tartalom a kép aljára kerül */
+  .hero-content {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 92%;
+    height: auto;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-end;
+    gap: 1.2rem;
+    padding-bottom: 2.5rem;
+  }
+
+  .hero-title {
+    font-size: clamp(2.2rem, 10vw, 3rem);
+    line-height: 1.05;
+  }
+
+  .hero-cta {
+    width: auto;
+    padding: 0.8rem 1.6rem;
+    font-size: 0.72rem;
+  }
+}
 @media (max-width: 600px) {
   .cards, .strip-grid { grid-template-columns: 1fr; }
   .gallery { grid-template-columns: 1fr; }
